@@ -1,0 +1,817 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+    />
+
+    <title>Tourism</title>
+  </head>
+  <body>
+    <!--Navbar starts-->
+    <div class="nav" id="navbar">
+      <!--nav-logo-->
+      <div class="nav-logo">
+        <img src="images/logo.jpg" alt="logo" />
+        <h4>MYTOURIST</h4>
+      </div>
+      <!--nav-logo ends-->
+      <!--nav-links-->
+      <div class="nav-links">
+        <button><NavLink className="nav-link" to="/"> Home </NavLink></button>
+        <button>
+          <NavLink className="nav-link" to="/about"> About </NavLink>
+        </button>
+        <button>
+          <NavLink className="nav-link" to="/packages"> Packages </NavLink>
+        </button>
+        <button>
+          <NavLink className="nav-link" to="/contact"> Contact </NavLink>
+        </button>
+      </div>
+      <!--nav-links ends-->
+    </div>
+    <!--Navbar ends-->
+    <div class="search-box">
+      <input type="text" placeholder="Search destinations, packages..." />
+      <button>Search</button>
+    </div>
+
+    <div class="container-fluid">
+      <!--caurosel starts-->
+      <div
+        id="carouselExampleCaptions"
+        class="carousel slide"
+        data-ride="carousel"
+      >
+        <ol class="carousel-indicators">
+          <li
+            data-target="#carouselExampleCaptions"
+            data-slide-to="0"
+            class="active"
+          ></li>
+          <li data-target="#carouselExampleCaptions" data-slide-to="1"></li>
+          <li data-target="#carouselExampleCaptions" data-slide-to="2"></li>
+        </ol>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img
+              src="2023-01-12-12-48-28-9MustVisitPlacesInNorthIndia.jpg"
+              class="d-block w-100"
+              alt="..."
+            />
+            <div class="carousel-caption">
+              <h5>Explore North India</h5>
+              <p>
+                Experience majestic mountains, royal palaces, and spiritual
+                destinations. Visit Kashmir, Himachal, Rajasthan, Delhi, and the
+                iconic Taj Mahal.
+              </p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img
+              src="east-india-1667103374-lb.jpg"
+              class="d-block w-100"
+              alt="..."
+            />
+            <div class="carousel-caption">
+              <h5>Discover East India</h5>
+              <p>
+                Enjoy scenic hills, ancient temples, rich culture, and serene
+                beaches. Explore West Bengal, Odisha, Sikkim, Darjeeling, and
+                the beauty of the East.
+              </p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img
+              src="places-to-visit-in-konkan.jpg"
+              class="d-block w-100"
+              alt="..."
+            />
+            <div class="carousel-caption">
+              <h5>Experience West India</h5>
+              <p>
+                Witness vibrant cities, desert landscapes, coastal beauty, and
+                historic forts. Travel through Gujarat, Maharashtra, Goa, and
+                the stunning Konkan coast.
+              </p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="R.jpg" class="d-block w-100" alt="..." />
+            <div class="carousel-caption">
+              <h5>Explore South India</h5>
+              <p>
+                Relax among lush greenery, hill stations, temples, and
+                backwaters. Visit Kerala, Tamil Nadu, Karnataka, Andhra Pradesh,
+                and Telangana.
+              </p>
+            </div>
+          </div>
+        </div>
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-target="#carouselExampleCaptions"
+          data-slide="prev"
+        >
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="sr-only">Previous</span>
+        </button>
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-target="#carouselExampleCaptions"
+          data-slide="next"
+        >
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="sr-only">Next</span>
+        </button>
+      </div>
+      <!--caurosel ends-->
+      <div class="exp-buttons">
+        <button class="expbu">Explore Now</button>
+      </div>
+    </div>
+    <!--aboutus start-->
+    <h2 class="heading-about">About Us</h2>
+    <div class="about">
+      <div class="lefttext">
+        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quam ad
+        corrupti, voluptatum recusandae ipsa voluptates tempore repudiandae
+        reiciendis corporis minima facere culpa eaque dolore! Possimus?
+        <button class="expbu">Know More</button>
+      </div>
+
+      <div class="rightaboutimg">
+        <img src="OOTY-1.jpg" alt="" />
+      </div>
+    </div>
+    <!--aboutus ends-->
+    <!--Packages starts-->
+    <div>
+      <div class="packages card">
+        <div
+          class="package1 north-package"
+          onmouseover="
+            changeBg('linear-gradient(to right,  rgb(241, 59, 98), orange)')
+          "
+          onmouseout="resetBg()"
+        >
+          <h4>North-India Package</h4>
+          <div
+            id="carouselExampleFade"
+            class="carousel slide carousel-fade north-carousel"
+            data-ride="carousel"
+          >
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <!--north india-->
+
+                <img src="images/shimla.webp" class="d-block w-100" alt="..." />
+              </div>
+              <div class="carousel-item">
+                <img src="images/Kashmir.jpg" class="d-block w-100" alt="..." />
+              </div>
+              <div class="carousel-item">
+                <img src="images/ladakh.jpg" class="d-block w-100" alt="..." />
+              </div>
+              <div class="carousel-item">
+                <img
+                  src="images/manali-5104279_1280.jpg"
+                  class="d-block w-100"
+                  alt="..."
+                />
+              </div>
+              <div class="carousel-item">
+                <img src="images/manali.jpg" class="d-block w-100" alt="..." />
+              </div>
+              <div class="carousel-item">
+                <img
+                  src="images/Mussoorie.jpg"
+                  class="d-block w-100"
+                  alt="..."
+                />
+              </div>
+              <div class="carousel-item">
+                <img src="images/q.webp" class="d-block w-100" alt="..." />
+              </div>
+              <div class="carousel-item">
+                <img
+                  src="images/Red-Fort.jpg"
+                  class="d-block w-100"
+                  alt="..."
+                />
+              </div>
+              <div class="carousel-item">
+                <img
+                  src="images/sharmalshala.jpg"
+                  class="d-block w-100"
+                  alt="..."
+                />
+              </div>
+              <div class="carousel-item">
+                <img src="images/shimla.webp" class="d-block w-100" alt="..." />
+              </div>
+              <div class="carousel-item">
+                <img src="images/taj.webp" class="d-block w-100" alt="..." />
+              </div>
+            </div>
+            <button
+              class="carousel-control-prev"
+              type="button"
+              data-target="#carouselExampleFade"
+              data-slide="prev"
+            >
+              <span
+                class="carousel-control-prev-icon"
+                aria-hidden="true"
+              ></span>
+              <span class="sr-only">Previous</span>
+            </button>
+            <button
+              class="carousel-control-next"
+              type="button"
+              data-target="#carouselExampleFade"
+              data-slide="next"
+            >
+              <span
+                class="carousel-control-next-icon"
+                aria-hidden="true"
+              ></span>
+              <span class="sr-only">Next</span>
+            </button>
+          </div>
+          <div class="package-card">
+            <!-- Nights plan -->
+            <div class="nights">
+              1N Srinagar • 1N Sonmarg • 2N Pahalgam • 1N Gulmarg • 1N Srinagar
+            </div>
+
+            <hr />
+
+            <!-- Inclusions -->
+            <div class="inclusions">
+              <ul>
+                <li>Round Trip Flights</li>
+                <li>3 Star Hotels</li>
+                <li>11 Activities</li>
+              </ul>
+              <ul>
+                <li>Intercity Car Transfers</li>
+                <li>Airport Transfers</li>
+                <li>Selected Meals</li>
+              </ul>
+            </div>
+
+            <!-- Highlights -->
+            <div class="highlights">
+              <p>✔ Gulmarg Gondola Tickets – Phase 1</p>
+              <p>✔ Tour of Pahalgam Valley</p>
+              <p>✔ Visit to Avantipura Ruins, Nishat Bagh, Cheshma Shahi</p>
+            </div>
+
+            <!-- Price box -->
+            <div class="price-box">
+              <div class="emi">
+                <span>No Cost EMI at</span>
+                <strong>₹12,408/month</strong>
+              </div>
+              <div class="price">
+                <strong>₹38,177</strong> <span>/Person</span>
+                <p>Total Price ₹76,354</p>
+              </div>
+            </div>
+          </div>
+          <button class="book">Book Now</button>
+        </div>
+        <!--east-->
+        <div
+          class="package2 north-package"
+          onmouseover="changeBg('linear-gradient(to right, green, lime)')"
+          onmouseout="resetBg()"
+        >
+          <h4>East India Package</h4>
+          <div
+            id="carouselExampleFade"
+            class="carousel slide carousel-fade north-carousel"
+            data-ride="carousel"
+          >
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <!--east-->
+                <img
+                  src="images/east/Chilika-Lake-Odisha-768x379.jpg"
+                  class="d-block w-100"
+                  alt="..."
+                />
+              </div>
+              <div class="carousel-item">
+                <img
+                  src="images/east/Howrah-Bridge-Landscape-76497-pixahive-1536x888.jpg"
+                  class="d-block w-100"
+                  alt="..."
+                />
+              </div>
+              <div class="carousel-item">
+                <img src="..." class="d-block w-100" alt="..." />
+              </div>
+              <div class="carousel-item">
+                <img
+                  src="images/east/Kaziranga.jpg"
+                  class="d-block w-100"
+                  alt="..."
+                />
+              </div>
+              <div class="carousel-item">
+                <img
+                  src="images/east/kol.jpg"
+                  class="d-block w-100"
+                  alt="..."
+                />
+              </div>
+              <div class="carousel-item">
+                <img
+                  src="images/east/Kurseong_places-to-visit-in-East-India.jpg"
+                  class="d-block w-100"
+                  alt="..."
+                />
+              </div>
+              <div class="carousel-item">
+                <img
+                  src="images/east/Lingaraj-Temple-Odisha-768x512.jpg"
+                  class="d-block w-100"
+                  alt="..."
+                />
+              </div>
+              <div class="carousel-item">
+                <img
+                  src="images/east/Mirik_places-to-visit-in-East-India.jpg"
+                  class="d-block w-100"
+                  alt="..."
+                />
+              </div>
+              <div class="carousel-item">
+                <img
+                  src="images/east/north-east-india-tour.jpg"
+                  class="d-block w-100"
+                  alt="..."
+                />
+              </div>
+            </div>
+            <button
+              class="carousel-control-prev"
+              type="button"
+              data-target="#carouselExampleFade"
+              data-slide="prev"
+            >
+              <span
+                class="carousel-control-prev-icon"
+                aria-hidden="true"
+              ></span>
+              <span class="sr-only">Previous</span>
+            </button>
+            <button
+              class="carousel-control-next"
+              type="button"
+              data-target="#carouselExampleFade"
+              data-slide="next"
+            >
+              <span
+                class="carousel-control-next-icon"
+                aria-hidden="true"
+              ></span>
+              <span class="sr-only">Next</span>
+            </button>
+          </div>
+          <div class="package-card">
+            <div class="nights">
+              2N Munnar • 1N Thekkady • 1N Alleppey • 1N Kochi
+            </div>
+
+            <hr />
+
+            <div class="inclusions">
+              <ul>
+                <li>Round Trip Flights</li>
+                <li>3 Star Premium Hotels</li>
+                <li>11 Activities</li>
+              </ul>
+              <ul>
+                <li>Private AC Cab Transfers</li>
+                <li>Airport Transfers</li>
+                <li>Selected Meals</li>
+              </ul>
+            </div>
+
+            <div class="highlights">
+              <p>✔ Munnar Tea Garden Visit</p>
+              <p>✔ Alleppey Backwater Houseboat Cruise</p>
+              <p>✔ Periyar Wildlife Sanctuary Tour</p>
+            </div>
+
+            <div class="price-box">
+              <div class="emi">
+                <span>No Cost EMI at</span>
+                <strong>₹11,299/month</strong>
+              </div>
+              <div class="price">
+                <strong>₹34,999</strong> <span>/Person</span>
+                <p>Total Price ₹69,998</p>
+              </div>
+            </div>
+          </div>
+
+          <button class="book">Book Now</button>
+        </div>
+        <div
+          class="package3 north-package"
+          onmouseover="changeBg('linear-gradient(to right, blue, cyan)')"
+          onmouseout="resetBg()"
+        >
+          <h4>West-India Package</h4>
+          <div
+            id="carouselExampleFade"
+            class="carousel slide carousel-fade north-carousel"
+            data-ride="carousel"
+          >
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <!--West-->
+                <img
+                  src="images/west/WhatsApp Image 2025-12-29 at 7.12.15 PM (1).jpeg"
+                  class="d-block w-100"
+                  alt="..."
+                />
+              </div>
+              <div class="carousel-item">
+                <img
+                  src="images/west/WhatsApp Image 2025-12-29 at 7.12.15 PM.jpeg"
+                  class="d-block w-100"
+                  alt="..."
+                />
+              </div>
+              <div class="carousel-item">
+                <img
+                  src="images/west/WhatsApp Image 2025-12-29 at 7.12.16 PM (1).jpeg"
+                  class="d-block w-100"
+                  alt="..."
+                />
+              </div>
+              <div class="carousel-item">
+                <img
+                  src="images/west/WhatsApp Image 2025-12-29 at 7.12.16 PM.jpeg"
+                  class="d-block w-100"
+                  alt="..."
+                />
+              </div>
+              <div class="carousel-item">
+                <img
+                  src="images/west/WhatsApp Image 2025-12-29 at 7.12.17 PM (1).jpeg"
+                  class="d-block w-100"
+                  alt="..."
+                />
+              </div>
+              <div class="carousel-item">
+                <img
+                  src="images/west/WhatsApp Image 2025-12-29 at 7.12.17 PM.jpeg"
+                  class="d-block w-100"
+                  alt="..."
+                />
+              </div>
+              <div class="carousel-item">
+                <img
+                  src="images/west/WhatsApp Image 2025-12-29 at 7.12.18 PM.jpeg"
+                  class="d-block w-100"
+                  alt="..."
+                />
+              </div>
+            </div>
+            <button
+              class="carousel-control-prev"
+              type="button"
+              data-target="#carouselExampleFade"
+              data-slide="prev"
+            >
+              <span
+                class="carousel-control-prev-icon"
+                aria-hidden="true"
+              ></span>
+              <span class="sr-only">Previous</span>
+            </button>
+            <button
+              class="carousel-control-next"
+              type="button"
+              data-target="#carouselExampleFade"
+              data-slide="next"
+            >
+              <span
+                class="carousel-control-next-icon"
+                aria-hidden="true"
+              ></span>
+              <span class="sr-only">Next</span>
+            </button>
+          </div>
+          <div class="package-card">
+            <div class="nights">
+              2N Munnar • 1N Thekkady • 1N Alleppey • 1N Kochi
+            </div>
+
+            <hr />
+
+            <div class="inclusions">
+              <ul>
+                <li>Round Trip Flights</li>
+                <li>3 Star Premium Hotels</li>
+                <li>11 Activities</li>
+              </ul>
+              <ul>
+                <li>Private AC Cab Transfers</li>
+                <li>Airport Transfers</li>
+                <li>Selected Meals</li>
+              </ul>
+            </div>
+
+            <div class="highlights">
+              <p>✔ Munnar Tea Garden Visit</p>
+              <p>✔ Alleppey Backwater Houseboat Cruise</p>
+              <p>✔ Periyar Wildlife Sanctuary Tour</p>
+            </div>
+
+            <div class="price-box">
+              <div class="emi">
+                <span>No Cost EMI at</span>
+                <strong>₹11,299/month</strong>
+              </div>
+              <div class="price">
+                <strong>₹34,999</strong> <span>/Person</span>
+                <p>Total Price ₹69,998</p>
+              </div>
+            </div>
+          </div>
+
+          <button class="book">Book Now</button>
+        </div>
+        <div
+          class="package4 north-package"
+          onmouseover="changeBg('linear-gradient(to right, purple, pink)')"
+          onmouseout="resetBg()"
+        >
+          <!--south-->
+          <div
+            id="carouselExampleFade"
+            class="carousel slide carousel-fade north-carousel"
+            data-ride="carousel"
+          >
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <img
+                  src="images/south/WhatsApp Image 2025-12-29 at 7.12.18 PM (1).jpeg"
+                  class="d-block w-100"
+                  alt="..."
+                />
+              </div>
+              <div class="carousel-item">
+                <img
+                  src="images/south/WhatsApp Image 2025-12-29 at 7.12.18 PM (2).jpeg"
+                  class="d-block w-100"
+                  alt="..."
+                />
+              </div>
+              <div class="carousel-item">
+                <img
+                  src="images/south/WhatsApp Image 2025-12-29 at 7.12.19 PM (1).jpeg"
+                  class="d-block w-100"
+                  alt="..."
+                />
+              </div>
+              <div class="carousel-item">
+                <img
+                  src="images/south/WhatsApp Image 2025-12-29 at 7.12.19 PM.jpeg"
+                  class="d-block w-100"
+                  alt="..."
+                />
+              </div>
+              <div class="carousel-item">
+                <img
+                  src="images/south/WhatsApp Image 2025-12-29 at 7.12.20 PM (1).jpeg"
+                  class="d-block w-100"
+                  alt="..."
+                />
+              </div>
+              <div class="carousel-item">
+                <img
+                  src="images/south/WhatsApp Image 2025-12-29 at 7.12.20 PM.jpeg"
+                  class="d-block w-100"
+                  alt="..."
+                />
+              </div>
+              <div class="carousel-item">
+                <img
+                  src="images/south/WhatsApp Image 2025-12-29 at 7.12.21 PM (1).jpeg"
+                  class="d-block w-100"
+                  alt="..."
+                />
+              </div>
+              <div class="carousel-item">
+                <img
+                  src="images/south/WhatsApp Image 2025-12-29 at 7.12.21 PM.jpeg"
+                  class="d-block w-100"
+                  alt="..."
+                />
+              </div>
+            </div>
+            <button
+              class="carousel-control-prev"
+              type="button"
+              data-target="#carouselExampleFade"
+              data-slide="prev"
+            >
+              <span
+                class="carousel-control-prev-icon"
+                aria-hidden="true"
+              ></span>
+              <span class="sr-only">Previous</span>
+            </button>
+            <button
+              class="carousel-control-next"
+              type="button"
+              data-target="#carouselExampleFade"
+              data-slide="next"
+            >
+              <span
+                class="carousel-control-next-icon"
+                aria-hidden="true"
+              ></span>
+              <span class="sr-only">Next</span>
+            </button>
+          </div>
+          <div class="package-card">
+            <div class="nights">
+              2N Munnar • 1N Thekkady • 1N Alleppey • 1N Kochi
+            </div>
+
+            <hr />
+
+            <div class="inclusions">
+              <ul>
+                <li>Round Trip Flights</li>
+                <li>3 Star Premium Hotels</li>
+                <li>11 Activities</li>
+              </ul>
+              <ul>
+                <li>Private AC Cab Transfers</li>
+                <li>Airport Transfers</li>
+                <li>Selected Meals</li>
+              </ul>
+            </div>
+
+            <div class="highlights">
+              <p>✔ Munnar Tea Garden Visit</p>
+              <p>✔ Alleppey Backwater Houseboat Cruise</p>
+              <p>✔ Periyar Wildlife Sanctuary Tour</p>
+            </div>
+
+            <div class="price-box">
+              <div class="emi">
+                <span>No Cost EMI at</span>
+                <strong>₹11,299/month</strong>
+              </div>
+              <div class="price">
+                <strong>₹34,999</strong> <span>/Person</span>
+                <p>Total Price ₹69,998</p>
+              </div>
+            </div>
+          </div>
+
+          <button class="book">Book Now</button>
+        </div>
+      </div>
+    </div>
+    <!--Packages ends-->
+    <!--Form start-->
+    <!-- Travel Enquiry Section -->
+    <section id="contact" class="contact-section py-5">
+      <div class="container">
+        <h2 class="text-center mb-4">Plan Your Trip With Us ✈️</h2>
+
+        <div class="row justify-content-center">
+          <div class="col-lg-9">
+            <div class="card shadow-lg p-4">
+              <form>
+                <!-- Personal Details -->
+                <h5 class="mb-3">Personal Details</h5>
+                <div class="form-row">
+                  <div class="form-group col-md-6">
+                    <label>Full Name</label>
+                    <input
+                      type="text"
+                      class="form-control"
+                      placeholder="Enter your name"
+                      required
+                    />
+                  </div>
+
+                  <div class="form-group col-md-6">
+                    <label>Email</label>
+                    <input
+                      type="email"
+                      class="form-control"
+                      placeholder="Enter your email"
+                      required
+                    />
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label>Phone Number</label>
+                  <input
+                    type="tel"
+                    class="form-control"
+                    placeholder="Enter phone number"
+                    required
+                  />
+                </div>
+
+                <hr />
+
+                <!-- Travel Details -->
+                <h5 class="mb-3">Travel Details</h5>
+
+                <div class="form-row">
+                  <div class="form-group col-md-6">
+                    <label>Select Package</label>
+                    <select class="form-control" required>
+                      <option selected disabled>Choose Package</option>
+                      <option>North India Package</option>
+                      <option>East India Package</option>
+                      <option>West India Package</option>
+                      <option>South India Package</option>
+                    </select>
+                  </div>
+
+                  <div class="form-group col-md-6">
+                    <label>Number of Travelers</label>
+                    <input
+                      type="number"
+                      class="form-control"
+                      min="1"
+                      placeholder="Enter number of persons"
+                      required
+                    />
+                  </div>
+                </div>
+
+                <div class="form-row">
+                  <div class="form-group col-md-6">
+                    <label>Travel Start Date</label>
+                    <input type="date" class="form-control" required />
+                  </div>
+
+                  <div class="form-group col-md-6">
+                    <label>Travel End Date</label>
+                    <input type="date" class="form-control" required />
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label>Special Requirements</label>
+                  <textarea
+                    class="form-control"
+                    rows="3"
+                    placeholder="Mention hotel preference, meals, transport, etc."
+                  ></textarea>
+                </div>
+
+                <div class="text-center">
+                  <button type="submit" class="btn btn-danger px-5">
+                    Send Travel Enquiry
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+  <script>
+    function changeBg(gradient) {
+      document.getElementById("navbar").style.background = gradient;
+    }
+
+    function resetBg() {
+      document.getElementById("navbar").style.background =
+        "linear-gradient(to right, rgba(223, 14, 14, 0.082), darkgray)";
+    }
+  </script>
+</html>

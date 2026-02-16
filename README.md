@@ -1,3 +1,33 @@
+🌍 Incredible India Tours – Tourism Website
+📌 Project Overview
+
+Incredible India Tours is a responsive tourism website built using React.js and Bootstrap 5.
+The website showcases different travel packages across North, South, East, and West India, along with essential pages like Home, About, and Contact.
+
+This project demonstrates routing, reusable components, responsive UI design, and structured layout development using modern React practices.
+
+🚀 Features
+
+🏠 Home Page with welcome section
+
+ℹ️ About Page describing the company
+
+📦 Tourism Packages Page (North, South, East, West India)
+
+🖼️ Image carousels for packages
+
+📞 Contact Form for user inquiries
+
+🧭 Navigation using React Router
+
+📱 Fully responsive design using Bootstrap
+
+🎨 Styled UI with clean layout
+
+
+
+
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
